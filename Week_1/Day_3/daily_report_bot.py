@@ -120,6 +120,8 @@ time.sleep(2)
 p.press('enter')
 time.sleep(5)
 
+p.press("alt", "f4")
+
 # Verify
 if os.path.isfile(full_path):
     print("SUCCESS: Excel file saved!")
